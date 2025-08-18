@@ -56,7 +56,7 @@ print(tok.decode(out[0], skip_special_tokens=True))
 
 | Directory | Description |
 |-----------|-------------|
-| `data/` | 13.6 k plain-language QA pairs from 2.7 k court verdicts |
+| `data/labor_law_alpaca.json` | 13.6 k plain-language QA pairs from 2.7 k court verdicts |
 | `labor_evaluation/` | training & evaluation scripts |
 | `web/` | Vue.js + FastAPI mobile-first web app |
 
