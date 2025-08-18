@@ -1,0 +1,36 @@
+
+models:
+  - name: adapt_law_llm_7b
+    hf_id: AdaptLLM/law-LLM
+    dtype: auto
+    chat_template: auto
+    max_new_tokens: 512
+    temperature: 0.2
+    top_p: 0.9
+
+  - name: finetuned_LaborLLM_7B
+    hf_id: billweng/LaborLLM-7B-sft  # 你的微调checkpoint
+    dtype: bfloat16
+    chat_template: auto
+    max_new_tokens: 512
+    temperature: 0.2
+    top_p: 0.9
+
+  - name: base_LawLLM_7B
+    hf_id: ShengbinYue/LawLLM-7B
+    dtype: auto
+    chat_template: auto
+    max_new_tokens: 512
+    temperature: 0.2
+    top_p: 0.9
+
+
+ 
+
+  - name: llama3_8b_lawyer
+    hf_id: StevenChen16/llama3-8b-Lawyer
+    dtype: auto
+    chat_template: auto
+    max_new_tokens: 512
+    temperature: 0.2
+    top_p: 0.9
