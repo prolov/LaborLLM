@@ -58,7 +58,7 @@ print(tok.decode(out[0], skip_special_tokens=True))
 |-----------|-------------|
 | `data/labor_law_alpaca.json` | 13.6 k plain-language QA pairs from 2.7 k court verdicts |
 | `labor_evaluation/` | training & evaluation scripts |
-| `web/` | Vue.js + FastAPI mobile-first web app |
+| `web/` | Boostrap + Flask mobile-first web app |
 
 ---
 
@@ -78,7 +78,7 @@ print(tok.decode(out[0], skip_special_tokens=True))
 git clone https://github.com/prolov/LaborLLM.git
 cd LaborLLM
 pip install -r requirements.txt
-llamafactory-cli train laborllm_lora_sft.yaml   # 3 h on 1× RTX 4090
+llamafactory-cli example/train_lora/train laborllm_lora_sft.yaml   # 3 h on 1× RTX 4090
 ```
 
 ---
