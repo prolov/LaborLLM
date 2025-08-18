@@ -78,7 +78,7 @@ print(tok.decode(out[0], skip_special_tokens=True))
 git clone https://github.com/prolov/LaborLLM.git
 cd LaborLLM
 pip install -r requirements.txt
-bash scripts/train_lora.sh   # 3 h on 1× RTX 4090
+llamafactory-cli train laborllm_lora_sft.yaml   # 3 h on 1× RTX 4090
 ```
 
 ---
